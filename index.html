@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="titulo">- Gerenciador de Tarefas-</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="ger">Gerenciador de Tarefas HUK</h1>
+        <button id="botao">+ Nova Tarefa</button>
+    </header>
+
+    <main>
+        <div class="kanban">
+            <div class="coluna" data-status="todo">
+                <h2>A Fazer</h2>
+                <div class="tarefas" id="todo"></div>
+            </div>
+
+            <div class="coluna" data-status="doing">
+                <h2>Em Progresso</h2>
+                <div class="tarefas" id="doing"></div>
+            </div>
+
+            <div class="coluna" data-status="done">
+                <h2>Concluído</h2>
+                <div class="tarefas" id="done"></div>
+            </div>
+        </div>
+    </main>
+
+    
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">Criar Tarefa</h2>
+
+            <label>Título *</label>
+            <input type="text" id="titulo">
+
+            <label>Descrição</label>
+            <textarea id="descricao"></textarea>
+
+            <label>Prioridade</label>
+            <select id="prioridade">
+                <option value="baixa">Baixa</option>
+                <option value="media">Média</option>
+                <option value="alta">Alta</option>
+            </select>
+
+            <label>Data de Vencimento</label>
+            <input type="date" id="data">
+
+            <div class="modal-actions">
+                <button id="salvar">Salvar</button>
+                <button id="cancelar" class="btn-cancelar">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script  type = "text/javascript" src="script.js"></script>
+</body>
+</html>
